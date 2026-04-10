@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+volcengine
+pydantic-settings
+python-dotenv
+click
